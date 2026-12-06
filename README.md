@@ -6,10 +6,10 @@ Built with **React 19 + Vite 8 + plain CSS**. No game engine, backend, external 
 
 ## Live site
 
-- GitHub Pages: **To be published** (owner decision)
-- Source repository: **To be created** (owner decision)
+- GitHub Pages: https://joey-foo.github.io/lantern-lane/
+- Source repository: https://github.com/joey-foo/lantern-lane
 
-No remote repository has been created and no deployment has been performed from this workspace.
+The site is served from the `gh-pages` branch of the repository.
 
 ## Development
 
@@ -23,10 +23,9 @@ npm test          # pure board-logic tests
 
 ## Deployment
 
-GitHub Pages is the only deployment target.
+GitHub Pages is the only deployment target. The repository is `joey-foo/lantern-lane` (public, required for Pages on a free account).
 
-1. Create or choose the GitHub repository (the owner decides the owner/name and public/private visibility).
-2. Build and publish the production bundle:
+1. Build and publish the production bundle:
 
 ```bash
 npm run build
@@ -39,13 +38,9 @@ Or run the convenience script, which performs the same two steps:
 ./deploy.sh
 ```
 
-`vite.config.js` uses `base: "./"`, so the build also works from a GitHub Pages project subpath such as `https://<owner>.github.io/<repo>/`.
+`vite.config.js` uses `base: "./"`, so the build also works from a GitHub Pages project subpath such as `https://joey-foo.github.io/lantern-lane/`.
 
-Before the first publish, the owner needs to provide:
-
-- the GitHub repository owner and name;
-- whether the repository should be public (required for GitHub Pages on a free account);
-- confirmation that the generated `dist/` may be pushed to the `gh-pages` branch.
+The first publish must be followed by enabling Pages for the repository (Settings → Pages → Source: `gh-pages` branch). After that, every `./deploy.sh` run updates the live site.
 
 ## Gameplay
 
